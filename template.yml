@@ -42,7 +42,7 @@ Resources:
               Resource: !Sub arn:${AWS::Partition}:events:${AWS::Region}:${AWS::AccountId}:event-bus/default
               Sid: AllowDefaultEventBusPut
           Version: "2012-10-17"
-      Runtime: nodejs24.x
+      Runtime: nodejs26.x
       Tags:
         prx:meta:tagging-version: 2021-04-07
         prx:cloudformation:stack-name: !Ref AWS::StackName
@@ -107,7 +107,7 @@ Resources:
         InvokeMode: BUFFERED
       Handler: index.handler
       MemorySize: 128
-      Runtime: nodejs24.x
+      Runtime: nodejs26.x
       Tags:
         prx:meta:tagging-version: 2021-04-07
         prx:cloudformation:stack-name: !Ref AWS::StackName
